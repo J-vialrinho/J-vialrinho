@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=3FB950&center=true&vCenter=true&width=650&lines=Olá!+Eu+sou+o+João+Victor+%F0%9F%91%8B;Desenvolvedor+Full+Stack+%26+Mobile;Java+%7C+React+Native+%7C+Python+%7C+SQL;Cloud%2C+DevOps+%26+Cybersecurity+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=3FB950&center=true&vCenter=true&width=680&lines=Ol%C3%A1!+Eu+sou+o+Jo%C3%A3o+Victor+%F0%9F%91%8B;Desenvolvedor+Full+Stack+%26+Mobile;Java+%7C+React+Native+%7C+Python+%7C+SQL;Cloud%2C+DevOps+%26+Cybersecurity+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
 
 </div>
 
@@ -62,12 +62,22 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=J-vialrinho&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true" height="175" alt="Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=J-vialrinho&layout=compact&langs_count=8&theme=github_dark&hide_border=true" height="175" alt="Most commit language" />
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" width="100%" />
+
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" height="180" />
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" height="180" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=J-vialrinho&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=J-vialrinho&theme=github-compact&area=true&hide_border=true" alt="Contribution Graph" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/J-vialrinho/J-vialrinho/output/pacman-contribution-graph-dark.svg" alt="Pacman" />
 
 </div>
 
