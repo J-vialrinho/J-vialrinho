@@ -6,13 +6,12 @@
 
 ## 👨‍💻 Sobre mim
 
-- 💼 Desenvolvedor Full Stack Freelancer & Estagiário de Infraestrutura e Redes na **Unimed Patos de Minas**
+- 💼 Desenvolvedor Full Stack Freelancer
 - 🎓 Graduando em **Sistemas de Informação** no **UNIPAM** (Bolsista 100% PROUNI)
-- ☕ Construindo back-ends robustos com **Java + Spring Boot** e interfaces web/mobile com **React, React Native e Python**
-- 🗄️ Modelando e otimizando bancos de dados **PostgreSQL/PostGIS, SQLite e MongoDB** (incluindo arquiteturas *offline-first*)
+- ☕ Construindo back-ends robustos com **Java + Spring Boot** e interfaces web/mobile com **React, React Native**
+- 🗄️ Modelando e otimizando bancos de dados **PostgreSQL/PostGIS, SQLite e MongoDB**
 - 🧪 Implementando **testes automatizados e unitários** com **JUnit** e foco em qualidade de software (QA)
 - 🛡️ Estudando **Cybersecurity**: segurança de aplicações web/APIs (Spring Security, JWT, OWASP Top 10), firewalls (FortiGate) e análise de redes
-- 🔧 Background prático em **infraestrutura, redes, Linux, Docker e hardware**
 
 ---
 
@@ -24,15 +23,15 @@
 
 **Front-end & Mobile**
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,flutter,html,css&theme=dark" alt="Front-end & Mobile" />
+<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,&theme=dark" alt="Front-end & Mobile" />
 
 **Databases & BaaS**
 
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,supabase&theme=dark" alt="Databases" />
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,&theme=dark" alt="Databases" />
 
 **DevOps, Cloud & Deploy**
 
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,powershell&theme=dark" alt="DevOps & Cloud" />
+<img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions&theme=dark" alt="DevOps & Cloud" />
 
 **Tools & IDEs**
 
@@ -52,7 +51,7 @@
 
 ## 📂 Projetos em Destaque
 
-- 🚜 **Minha Fazenda App** — Aplicativo mobile de gestão agropecuária *offline-first* com mapeamento geoespacial via satélite e rastreabilidade por QR Code (`React Native`, `Expo`, `TypeScript`, `SQLite/Drizzle`, `PowerSync`, `Java 21`, `Spring Boot`, `PostGIS`, `Mapbox`).
+- 🚜 **Minha Fazenda App** — Aplicativo mobile de gestão agropecuária com mapeamento geoespacial via satélite e rastreabilidade por QR Code (`React Native`, `Expo`, `TypeScript`, `SQLite/Drizzle`, `PowerSync`, `Java 21`, `Spring Boot`, `PostGIS`, `Mapbox`).
 - 🍕 **Sistema Caixa Certo** — Solução desktop completa (PDV, KDS em tempo real e ERP) com análise de dados financeiros (`Python`, `Flet`, `MongoDB Atlas`, `Pandas`).
 - 🏋️ **S.O.M.A (Sistema DCC)** — Sistema desktop de avaliação física e antropometria com geração automatizada de PDF e API de validação de licenças (`JavaFX`, `Spring Boot`, `SQLite`, `JUnit`, `Docker`).
 
